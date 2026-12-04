@@ -8,3 +8,19 @@ function randomValueFromArray(array) {
   const random = Math.floor(Math.random() * array.length);
   return array[random];
 }
+
+const characters = ["Willy the Goblin", "Big Daddy", "Father Christmas"];
+const places = ["the soup kitchen", "Disneyland", "the White House"];
+const events = [
+  "spontaneously combusted",
+  "melted into a puddle on the sidewalk",
+  "turned into a slug and slithered away",
+];
+
+function returnRandomStoryString() {
+  const character = randomValueFromArray(characters);
+  const place = randomValueFromArray(places);
+  const event = randomValueFromArray(events);
+  return `It was 94 Fahrenheit outside, so ${character} went for a walk. When they got to ${place}, they stared in horror for a few moments, then ${event}. Bob saw the whole thing, but was not surprised — ${character} weighs 300 pounds, and it was a hot day.`;
+}
+
