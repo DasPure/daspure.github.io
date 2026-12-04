@@ -24,3 +24,22 @@ function returnRandomStoryString() {
   return `It was 94 Fahrenheit outside, so ${character} went for a walk. When they got to ${place}, they stared in horror for a few moments, then ${event}. Bob saw the whole thing, but was not surprised — ${character} weighs 300 pounds, and it was a hot day.`;
 }
 
+function generateStory() {
+  let newStory = returnRandomStoryString();
+
+  if (document.getElementById("uk").checked) {
+    const weight = Math.round(300 / 14) + " stone";
+    const temperature = Math.round((94 - 32) * 5 / 9) + " Celsius";
+    newStory = newStory.replace("300 pounds", weight).replace("94 Fahrenheit", temperature);
+  }
+
+  const name = customName.value.trim();
+  if (name) {
+    newStory = newStory.replace("Bob", () => name);
+  }
+
+  story.textContent = newStory;
+  story.style.visibility = "visible";
+}
+
+generateBtn.addEventListener("click", generateStory);
