@@ -36,3 +36,30 @@ h1 {
   text-align: center;
 }
 
+button {
+  background: rgb(150 150 150 / 0.6);
+  border: 1px solid #999999;
+  position: absolute;
+  cursor: pointer;
+  top: 2px;
+  left: 2px;
+}
+
+button:hover,
+button:focus {
+  color: rgb(150 150 150 / 1);
+  background-color: black;
+}
+
+.thumb-bar {
+  display: flex;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.thumb-bar img {
+  display: block;
+  min-width: 0;
+  width: 0;
+  flex: 1;
+}
