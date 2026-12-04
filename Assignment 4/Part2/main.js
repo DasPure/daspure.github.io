@@ -17,3 +17,28 @@ function updateDisplayedImage(event) {
   displayedImage.src = event.currentTarget.src;
   displayedImage.alt = event.currentTarget.alt;
 }
+
+for (const image of images) {
+  const thumbnail = document.createElement("img");
+  thumbnail.src = baseURL + image.filename;
+  thumbnail.alt = image.alt;
+  thumbnail.tabIndex = 0;
+  thumbBar.appendChild(thumbnail);
+  thumbnail.addEventListener("click", updateDisplayedImage);
+  thumbnail.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") {
+      updateDisplayedImage(event);
+    }
+  });
+}
+
+btn.addEventListener("click", () => {
+  if (btn.classList.contains("dark")) {
+    btn.textContent = "Lighten";
+    overlay.style.backgroundColor = "rgb(0 0 0 / 0.5)";
+  } else {
+    btn.textContent = "Darken";
+    overlay.style.backgroundColor = "transparent";
+  }
+  btn.classList.toggle("dark");
+}); 
