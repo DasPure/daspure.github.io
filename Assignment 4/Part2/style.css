@@ -1,0 +1,18 @@
+/*
+Name: Evan Chen
+File: style.css
+Date: 04 December 2026
+Displays gallery thumbnails and a light or dark overlay.
+*/
+
+body {
+  font-family: sans-serif;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  background-color: lightgray;
+}
+
+h1 {
+  text-align: center;
+}
