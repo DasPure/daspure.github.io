@@ -112,4 +112,29 @@ class EvilCircle extends Shape {
     });
   }
 
-  
+    draw() {
+    ctx.beginPath();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = this.color;
+    ctx.arc(this.x, this.y, this.size, 0, 2 * Math.PI);
+    ctx.stroke();
+  }
+
+  checkBounds() {
+    const edge = this.size + 2;
+    this.x = Math.max(edge, Math.min(width - edge, this.x));
+    this.y = Math.max(edge, Math.min(height - edge, this.y));
+  }
+
+   collisionDetect() {
+    for (const ball of balls) {
+      const distance = Math.hypot(this.x - ball.x, this.y - ball.y);
+      if (ball.exists && distance < this.size + ball.size) {
+        ball.exists = false;
+        remainingBalls--;
+        counter.textContent = "Ball count: " + remainingBalls;
+      }
+    }
+  }
+}
+
