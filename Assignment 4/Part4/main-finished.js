@@ -138,3 +138,28 @@ class EvilCircle extends Shape {
   }
 }
 
+const evilCircle = new EvilCircle(width / 2, height / 2);
+const counter = document.querySelector("#ball-count");
+let remainingBalls = balls.length;
+counter.textContent = "Ball count: " + remainingBalls;
+
+function loop() {
+  ctx.fillStyle = "rgba(0, 0, 0, 0.25)";
+  ctx.fillRect(0, 0, width, height);
+
+  for (const ball of balls) {
+    if (ball.exists) {
+      ball.draw();
+      ball.update();
+      ball.collisionDetect();
+    }
+  }
+
+  evilCircle.checkBounds();
+  evilCircle.draw();
+  evilCircle.collisionDetect();
+
+  requestAnimationFrame(loop);
+}
+
+loop();
