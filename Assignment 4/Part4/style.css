@@ -31,3 +31,18 @@ h1 {
   text-shadow: 0 0 4px white;
 }
 
+canvas { display: block; }
+
+body { background-color: black; }
+
+#ball-count, .controls {
+  position: absolute;
+  margin: 0;
+  right: 5px;
+  color: #aaa;
+}
+
+#ball-count { top: 35px; }
+.controls { top: 58px; }
+
+h1, #ball-count, .controls { pointer-events: none; }
