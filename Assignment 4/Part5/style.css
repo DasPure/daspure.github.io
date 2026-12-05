@@ -108,3 +108,14 @@ button {
   display: block;
 }
 
+button:hover,
+button:focus {
+  background-color: #eeeeee;
+  cursor: pointer;
+}
+
+.woodland { display: block; width: 100%; height: auto; }
+
+#form-status { text-align: center; }
+
+textarea { max-width: 100%; }
