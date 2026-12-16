@@ -283,3 +283,69 @@ img {
   outline: 3px solid #004f9e;
   outline-offset: 3px;
 }
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  padding: 1rem;
+  background: white;
+  color: #2a2a2a;
+  font: 1.6rem sans-serif;
+  transform: translateY(-120%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.search input[type="search"], .comment-form input {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  body {
+    width: 94%;
+  }
+
+  main, nav {
+    display: block;
+  }
+
+  article {
+    margin: 0 0 10px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: .5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  article, footer, .secondary {
+    padding: 10px 15px;
+  }
+
+  .comment-form .flex-pair {
+    display: grid;
+    gap: .5rem;
+    padding-inline: 0;
+  }
+
+  .comment-form label {
+    text-align: left;
+  }
+
+  .comment-form input {
+    margin-left: 0;
+  }
+
+  .comment-container {
+    padding-left: 0;
+  }
+
+  .comment-container li {
+    display: block;
+  }
+}
