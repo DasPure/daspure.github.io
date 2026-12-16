@@ -20,3 +20,20 @@ form.onsubmit = function (event) {
   event.preventDefault();
   submitComment();
 };
+
+function submitComment() {
+  const listItem = document.createElement('li');
+  const namePara = document.createElement('p');
+  const commentPara = document.createElement('p');
+
+  namePara.textContent = nameField.value;
+  commentPara.textContent = commentField.value;
+
+  listItem.appendChild(namePara);
+  listItem.appendChild(commentPara);
+  list.appendChild(listItem);
+
+  nameField.value = '';
+  commentField.value = '';
+  commentStatus.textContent = 'Comment added.';
+}
