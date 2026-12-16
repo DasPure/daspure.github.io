@@ -1,0 +1,66 @@
+/*
+Name: Evan Chen
+File: style.css
+Date: 15 December 2026
+Styles for the wildlife article.
+*/
+
+/* || General setup */
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 10px;
+  background-color: #dde;
+}
+
+body {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* || typography */
+
+h1, h2, h3, h4 {
+  font-family: 'Sonsie One', cursive;
+  color: #2a2a2a;
+}
+
+p, input, button, li, table, label, summary {
+  font-family: 'Open Sans Condensed', sans-serif;
+  color: #2a2a2a;
+}
+
+h1 {
+  font-size: 4rem;
+  text-align: center;
+  color: #2a2a2a;
+}
+
+h2 {
+  font-size: 3rem;
+  text-align: center;
+}
+
+h3 {
+  font-size: 2.2rem;
+}
+
+p, li, table {
+  font-size: 1.6rem;
+  line-height: 1.5;
+}
+
+/* || header layout */
+
+nav, article, footer, .secondary {
+  background-color: #fff;
+}
+
+article, footer, .secondary {
+  padding: 10px 30px;
+}
